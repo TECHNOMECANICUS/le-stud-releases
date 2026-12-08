@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "version": "2.2.0",
+  "displayVersion": "2.2",
+  "releaseTitle": "Le stud’ 2.2",
+  "tagline": "A more connected creative workspace.",
+  "tag": "v2.2.0",
+  "highlights": [
+    "Smarter project progression",
+    "Interactive task notifications",
+    "New project completion and shipping celebrations",
+    "Integrated Software Update"
+  ],
+  "patchNotes": "# New features\n\n- Integrated Software Update presents release artwork, highlights, and full patch notes, with a direct installer download.\n- Completion and shipping celebrations appear after their events are successfully saved.\n- Task deadline notifications include identifiers and routing to their related task or Tasks view when activated.\n- Project cards include contextual actions for opening, editing, archiving, restoring, and deleting projects.\n\n## Improvements\n\n- Project progression more accurately reflects production stages and completed tasks.\n- Shipping updates project visibility while preserving its actual progress and saved export.\n- Public version labels omit a zero patch component, while internal versions retain all three components.\n- Dialog coordination and keyboard focus are more consistent.\n\n## Stability and reliability\n\n- Project and reference deletion preserve workspace data when confirmation or persistence fails.\n- Native asynchronous confirmation now waits for an explicit affirmative response.\n- Workspace persistence safeguards preserve the last saved state when a write fails.\n- Automated regression coverage now includes deletion, shipping, dialogs, and release metadata.",
+  "banner": {
+    "filename": "release-banner.png",
+    "url": "https://github.com/TECHNOMECANICUS/le-stud-releases/releases/download/v2.2.0/release-banner.png",
+    "fallbackFilename": "banner-default.svg",
+    "fallbackUrl": "https://github.com/TECHNOMECANICUS/le-stud-releases/releases/download/v2.2.0/banner-default.svg"
+  },
+  "macosArm64": {
+    "filename": "Le-stud-2.2-macOS-arm64.dmg",
+    "dmgUrl": "https://github.com/TECHNOMECANICUS/le-stud-releases/releases/download/v2.2.0/Le-stud-2.2-macOS-arm64.dmg",
+    "zipUrl": null
+  }
+}
